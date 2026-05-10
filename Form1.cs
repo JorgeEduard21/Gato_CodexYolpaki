@@ -13,16 +13,18 @@ namespace Gato_CodexYolpaki
 {
     public partial class Form1 : Form
     {
-
+        #region Variables
         private Button[] botones;
 
-        private Image imagenX;
-        private Image imagenO;
+        private Image imagenY;
+        private Image imagenZ;
         
         private char[] Tablero = new char[9];
-        private char Jugador = 'X';
-        private char IA = 'O';
+        private char Jugador = 'Y';
+        private char IA = 'Z';
         private bool juegoTerminado = false;
+
+        #endregion
 
         public Form1()
         {
@@ -40,7 +42,7 @@ namespace Gato_CodexYolpaki
         private void IniciarJuego()
         {
             juegoTerminado = false;
-            lblEstado.Text = "Tu turno (X)";
+            lblEstado.Text = "Inicia el juego";
             for (int i = 0; i < 9; i++)
             {
                 Tablero[i] = ' ';
@@ -55,8 +57,8 @@ namespace Gato_CodexYolpaki
         {
             if (File.Exists("Gato.png") && File.Exists("Raton.png"))
             {
-                imagenX = Image.FromFile("Gato.png");
-                imagenO = Image.FromFile("Raton.png");
+                imagenY = Image.FromFile("Gato.png");
+                imagenZ = Image.FromFile("Raton.png");
             }
         }
 
@@ -74,7 +76,7 @@ namespace Gato_CodexYolpaki
 
                 if (!ComprobarEstado())
                 {
-                    lblEstado.Text = "Turno de la IA (O)...";
+                    lblEstado.Text = "Turno de la IA";
                     this.Refresh();
                     TurnoIA();
                     ComprobarEstado();
@@ -110,15 +112,15 @@ namespace Gato_CodexYolpaki
         {
             Tablero[indice] = jugadorActual;
 
-            if (jugadorActual == 'X')
+            if (jugadorActual == 'Y')
             {
-                if (imagenX != null) botones[indice].Image = RedimensionarImagen(imagenX, botones[indice].Width - 10, botones[indice].Height - 10);
-                else botones[indice].Text = "X";
+                if (imagenY != null) botones[indice].Image = RedimensionarImagen(imagenY, botones[indice].Width - 10, botones[indice].Height - 10);
+                else botones[indice].Text = "Y";
             }
             else
             {
-                if (imagenO != null) botones[indice].Image = RedimensionarImagen(imagenO, botones[indice].Width - 10, botones[indice].Height - 10);
-                else botones[indice].Text = "O"; 
+                if (imagenZ != null) botones[indice].Image = RedimensionarImagen(imagenZ, botones[indice].Width - 10, botones[indice].Height - 10);
+                else botones[indice].Text = "Z"; 
             }
 
             // Esto provocaba que se hiceira gris por que los desactivava y mejor lo quite pq a malpica no le gusta
@@ -140,7 +142,7 @@ namespace Gato_CodexYolpaki
         private void TurnoIA()
         {
             int mejorPuntaje = int.MinValue;
-            int mejorMovimiento = -1;
+            int mejorMovimiento =  - 1;
 
             for (int i = 0; i < 9; i++)
             {
@@ -148,7 +150,7 @@ namespace Gato_CodexYolpaki
                 {
                     Tablero[i] = IA; 
                     int puntaje = Minimax(Tablero, 0, false);
-                    Tablero[i] = ' '; 
+                    Tablero[i] = ' ';
                     if (puntaje > mejorPuntaje)
                     {
                         mejorPuntaje = puntaje;

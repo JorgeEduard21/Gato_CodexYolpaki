@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.A1 = new System.Windows.Forms.Button();
             this.B1 = new System.Windows.Forms.Button();
             this.C1 = new System.Windows.Forms.Button();
@@ -45,10 +46,12 @@
             // 
             // A1
             // 
-            this.A1.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.A1.BackColor = System.Drawing.Color.Transparent;
             this.A1.Cursor = System.Windows.Forms.Cursors.PanNW;
+            this.A1.FlatAppearance.BorderSize = 0;
             this.A1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.A1.Location = new System.Drawing.Point(265, 227);
+            this.A1.ForeColor = System.Drawing.Color.Transparent;
+            this.A1.Location = new System.Drawing.Point(265, 239);
             this.A1.Name = "A1";
             this.A1.Size = new System.Drawing.Size(136, 101);
             this.A1.TabIndex = 0;
@@ -56,10 +59,12 @@
             // 
             // B1
             // 
-            this.B1.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.B1.BackColor = System.Drawing.Color.Transparent;
             this.B1.Cursor = System.Windows.Forms.Cursors.PanNorth;
+            this.B1.FlatAppearance.BorderSize = 0;
             this.B1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.B1.Location = new System.Drawing.Point(407, 227);
+            this.B1.ForeColor = System.Drawing.Color.Transparent;
+            this.B1.Location = new System.Drawing.Point(407, 239);
             this.B1.Name = "B1";
             this.B1.Size = new System.Drawing.Size(136, 101);
             this.B1.TabIndex = 1;
@@ -67,10 +72,12 @@
             // 
             // C1
             // 
-            this.C1.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.C1.BackColor = System.Drawing.Color.Transparent;
             this.C1.Cursor = System.Windows.Forms.Cursors.PanNE;
+            this.C1.FlatAppearance.BorderSize = 0;
             this.C1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.C1.Location = new System.Drawing.Point(549, 227);
+            this.C1.ForeColor = System.Drawing.Color.Transparent;
+            this.C1.Location = new System.Drawing.Point(549, 239);
             this.C1.Name = "C1";
             this.C1.Size = new System.Drawing.Size(136, 101);
             this.C1.TabIndex = 2;
@@ -78,10 +85,12 @@
             // 
             // A2
             // 
-            this.A2.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.A2.BackColor = System.Drawing.Color.Transparent;
             this.A2.Cursor = System.Windows.Forms.Cursors.PanWest;
+            this.A2.FlatAppearance.BorderSize = 0;
             this.A2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.A2.Location = new System.Drawing.Point(265, 332);
+            this.A2.ForeColor = System.Drawing.Color.Transparent;
+            this.A2.Location = new System.Drawing.Point(265, 344);
             this.A2.Name = "A2";
             this.A2.Size = new System.Drawing.Size(136, 101);
             this.A2.TabIndex = 3;
@@ -89,10 +98,12 @@
             // 
             // B2
             // 
-            this.B2.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.B2.BackColor = System.Drawing.Color.Transparent;
             this.B2.Cursor = System.Windows.Forms.Cursors.NoMove2D;
+            this.B2.FlatAppearance.BorderSize = 0;
             this.B2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.B2.Location = new System.Drawing.Point(407, 332);
+            this.B2.ForeColor = System.Drawing.Color.Transparent;
+            this.B2.Location = new System.Drawing.Point(407, 344);
             this.B2.Name = "B2";
             this.B2.Size = new System.Drawing.Size(136, 101);
             this.B2.TabIndex = 4;
@@ -100,10 +111,12 @@
             // 
             // C2
             // 
-            this.C2.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.C2.BackColor = System.Drawing.Color.Transparent;
             this.C2.Cursor = System.Windows.Forms.Cursors.PanEast;
+            this.C2.FlatAppearance.BorderSize = 0;
             this.C2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.C2.Location = new System.Drawing.Point(549, 332);
+            this.C2.ForeColor = System.Drawing.Color.Transparent;
+            this.C2.Location = new System.Drawing.Point(549, 344);
             this.C2.Name = "C2";
             this.C2.Size = new System.Drawing.Size(136, 101);
             this.C2.TabIndex = 5;
@@ -111,10 +124,12 @@
             // 
             // A3
             // 
-            this.A3.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.A3.BackColor = System.Drawing.Color.Transparent;
             this.A3.Cursor = System.Windows.Forms.Cursors.PanSW;
+            this.A3.FlatAppearance.BorderSize = 0;
             this.A3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.A3.Location = new System.Drawing.Point(265, 439);
+            this.A3.ForeColor = System.Drawing.Color.Transparent;
+            this.A3.Location = new System.Drawing.Point(265, 451);
             this.A3.Name = "A3";
             this.A3.Size = new System.Drawing.Size(136, 101);
             this.A3.TabIndex = 6;
@@ -122,10 +137,12 @@
             // 
             // B3
             // 
-            this.B3.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.B3.BackColor = System.Drawing.Color.Transparent;
             this.B3.Cursor = System.Windows.Forms.Cursors.PanSouth;
+            this.B3.FlatAppearance.BorderSize = 0;
             this.B3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.B3.Location = new System.Drawing.Point(407, 439);
+            this.B3.ForeColor = System.Drawing.Color.Transparent;
+            this.B3.Location = new System.Drawing.Point(407, 451);
             this.B3.Name = "B3";
             this.B3.Size = new System.Drawing.Size(136, 101);
             this.B3.TabIndex = 7;
@@ -133,10 +150,12 @@
             // 
             // C3
             // 
-            this.C3.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.C3.BackColor = System.Drawing.Color.Transparent;
             this.C3.Cursor = System.Windows.Forms.Cursors.PanSE;
+            this.C3.FlatAppearance.BorderSize = 0;
             this.C3.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.C3.Location = new System.Drawing.Point(549, 439);
+            this.C3.ForeColor = System.Drawing.Color.Transparent;
+            this.C3.Location = new System.Drawing.Point(549, 451);
             this.C3.Name = "C3";
             this.C3.Size = new System.Drawing.Size(136, 101);
             this.C3.TabIndex = 8;
@@ -144,6 +163,7 @@
             // 
             // BtnReiniciar
             // 
+            this.BtnReiniciar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.BtnReiniciar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.BtnReiniciar.Location = new System.Drawing.Point(265, 171);
             this.BtnReiniciar.Name = "BtnReiniciar";
@@ -177,7 +197,7 @@
             this.btnNada.BackColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.btnNada.Enabled = false;
             this.btnNada.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnNada.Location = new System.Drawing.Point(265, 227);
+            this.btnNada.Location = new System.Drawing.Point(265, 239);
             this.btnNada.Name = "btnNada";
             this.btnNada.Size = new System.Drawing.Size(420, 313);
             this.btnNada.TabIndex = 12;
@@ -189,7 +209,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ButtonFace;
-            this.ClientSize = new System.Drawing.Size(933, 625);
+            this.ClientSize = new System.Drawing.Size(976, 625);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.lblEstado);
             this.Controls.Add(this.BtnReiniciar);
@@ -203,6 +223,7 @@
             this.Controls.Add(this.B1);
             this.Controls.Add(this.A1);
             this.Controls.Add(this.btnNada);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "Form1";
             this.Text = "GATO - Codex Yolpaki";
             this.Load += new System.EventHandler(this.Form1_Load);
